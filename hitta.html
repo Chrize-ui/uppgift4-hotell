@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hitta till Dai-ichi Hotel Tokyo nära Shimbashi Station. 
+    Enkel väg från Narita och Haneda Airport, bara några minuters promenad från stationen.">
+    <title>Hitta hit | Dai-ichi Hotel Tokyo nära Shimbashi Station</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <div class="logo-container">
+            <a href="index.html">
+    <div class="logo">
+        <img src="bilder/logo.webp" alt="Dai-ichi Hotel Tokyo Logo">
+    </div>
+    </a>
+
+    <div class="logo-image">
+        <img src="bilder/header.avif" alt="Dai-ichi Hotel Tokyo Header">
+    </div>
+</div>
+        
+    </header>
+
+    <nav>
+    <ul>
+        <li><a href="index.html" class="active">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="hitta">
+        <h1>Hitta till Dai-ichi Hotel Tokyo</h1>
+        <p>Dai-ichi Hotel Tokyo är bekvämt beläget i hjärtat av Shimbashi, Minato-ku, Tokyo.</p>
+         <p>Här är några enklasätt att hitta till vårt hotell:</p>
+        <h2>Adress:</h2>
+        <p>1-2-6 Shimbashi, Minato-ku, Tokyo, Japan, 105-8621</p>
+        <h2>Från Narita International Airport:</h2>
+        <p>Ta Narita Express (N'EX) till Tokyo Station.</p>
+        <p>Byt sedan till JR Yamanote Line och åk till Shimbashi Station.</p> 
+        <p>Vårt hotell ligger inom gångavstånd från stationen.</p>
+        <h2>Från Haneda Airport:</h2>
+        <p>Ta Tokyo Monorail till Hamamatsucho Station.</p>
+        <p>Byt sedan till JR Yamanote Line och åk till Shimbashi Station.</p> 
+        <p>Vårt hotell ligger inom gångavstånd från stationen.</p>
+        <h2>Från Shimbashi Station:</h2>
+        <p>Gå ut från Shimbashi Station via den västra utgången.</p>
+        <p>Vårt hotell ligger bara 3 minuters promenad från stationen </p>
+        <p>Följ skyltarna mot Dai-ichi Hotel Tokyo.</p>
+    </section>
+
+ <div class="opening-hours">
+        <h2>Hitta oss</h2>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.3324121321907!2d139.7573869!3d35.668816199999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bec0083eb21%3A0x81bfceb01efe8f84!2sDai-ichi%20Hotel%20Tokyo!5e0!3m2!1ssv!2sse!4v1764094486253!5m2!1ssv!2sse"
+                style="width: 100%;"
+                height="300"
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+
+
+</main>
+
+<footer>
+    Dai-ichi Hotell Tokyo | 105-8621 | 1-2-6 Shimbashi, Minato-ku, Tokyo, Japan | Tel: +81-3-3501-4411
+</footer>
+<script>
+ const navLinks = document.querySelectorAll('nav ul li a');
+ const currentPage = window.location.pathname.split("/").pop();
+
+  navLinks.forEach(link => {
+    const linkPage = link.getAttribute('href');
+    if(linkPage === currentPage){
+      link.classList.add('active'); 
+    } else {
+      link.classList.remove('active');
+    }
+  });
+</script>
+
+    
+</body>
+</html>

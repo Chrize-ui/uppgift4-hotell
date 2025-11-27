@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Upplev Dai-ichi Hotel Tokyo,
+    ett elegant fyrstjärnigt hotell nära Shimbashi Station. 
+    Njut av japansk gästfrihet, rymliga rum och exklusiva restauranger i hjärtat av Tokyo.">
+
+    <title>Dai-ichi Hotel Tokyo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <a href="index.html">
+    <div class="logo">
+        <img src="bilder/logo.webp" alt="Dai-ichi Hotel Tokyo Logo">
+    </div>
+    </a>
+
+    <div class="logo-image">
+        <img src="bilder/header.avif" alt="Dai-ichi Hotel Tokyo Header">
+    </div>
+</div>
+
+
+
+        
+    </header>
+
+    <nav>
+    <ul>
+        <li><a href="index.html" class="active">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
+<main>
+    <section class="welcome">
+<h1>Välkommen till Dai-ichi hotell i Tokyo</h1>
+
+<p>Dai-ichi Hotel Tokyo är ett klassiskt och elegant fyrstjärnigt hotell beläget i hjärtat av Shimbashi, 
+ett av Tokyos mest livliga affärs- och nöjesområden. Sedan öppningen har vårt hotell varit känt för sin 
+tidlösa stil, sitt varma bemötande och sin höga servicekvalitet. Vi strävar efter att erbjuda varje gäst 
+en harmonisk kombination av japansk gästfrihet och internationell komfort.
+Med våra rymliga och välutrustade rum, flera förstklassiga restauranger och avkopplande faciliteter vill vi skapa en 
+miljö där både affärsresenärer och semesterfirare kan känna sig hemma. På de övre våningarna hittar du våra exklusiva 
+matupplevelser och loungeområden med utsikt över stadens pulserande centrum.
+Dai-ichi Hotel Tokyo ligger bara några steg från Shimbashi Station, vilket gör det enkelt att ta sig till Tokyos främsta
+ sevärdheter, shoppingområden och affärsdistrikt. Vårt mål är att göra varje vistelse smidig, minnesvärd och fylld av 
+ omtanke oavsett om du besöker staden för arbete eller nöje.
+Välkommen till en hotellupplevelse där tradition möter modern elegans.</p>
+    </section>
+
+
+<aside class="slideshow">
+    <div class="slides">
+        <img src="bilder/hotell.webp" alt="Dai-ichi Hotel Tokyo Bild 1">
+        <img src="bilder/hotell2.jpg" alt="Dai-ichi Hotel Tokyo Bild 2">
+        <img src="bilder/hotell3.jpg" alt="Dai-ichi Hotel Tokyo Bild 3">
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+</aside>
+</main>
+
+<footer>
+    Dai-ichi Hotell Tokyo | 105-8621 | 1-2-6 Shimbashi, Minato-ku, Tokyo, Japan | Tel: +81-3-3501-4411
+</footer>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".slides img");
+
+function showSlide(i) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    slides[i].classList.add("active");
+}
+
+
+showSlide(index);
+
+
+document.querySelector(".next").onclick = () => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+};
+document.querySelector(".prev").onclick = () => {
+    index = (index - 1 + slides.length) % slides.length;
+    showSlide(index);
+};
+
+setInterval(() => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+}, 4000);
+</script>
+<script>
+  
+  const navLinks = document.querySelectorAll('nav ul li a');
+  
+  const currentPage = window.location.pathname.split("/").pop();
+
+  navLinks.forEach(link => {
+    const linkPage = link.getAttribute('href');
+    if(linkPage === currentPage){
+      link.classList.add('active'); 
+    } else {
+      link.classList.remove('active'); 
+    }
+  });
+</script>
+
+
+    
+</body>
+</html>

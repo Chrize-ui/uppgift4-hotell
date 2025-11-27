@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boka ditt rum på Dai-ichi Hotel Tokyo. 
+    Välj mellan enkelrum, dubbelrum och lyxsviter nära Shimbashi Station, japansk komfort och förstklassig service.">
+
+    <title>Boka rum | Dai-ichi Hotel Tokyo. Enkelrum, Dubbelrum & Sviter</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <div class="logo-container">
+            <a href="index.html">
+    <div class="logo">
+        <img src="bilder/logo.webp" alt="Dai-ichi Hotel Tokyo Logo">
+    </div>
+    </a>
+
+    <div class="logo-image">
+        <img src="bilder/header.avif" alt="Dai-ichi Hotel Tokyo Header">
+    </div>
+</div>
+        
+    </header>
+
+    <nav>
+    <ul>
+        <li><a href="index.html" class="active">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+</nav>
+
+<main class="booking-container">
+
+    
+    <section class="booking-form">
+
+        <h2>Boka ditt rum</h2>
+
+        <label>Förnamn</label>
+        <input type="text">
+        
+        <label>Efternamn</label>
+        <input type="text">
+
+        <label>E-mail</label>
+        <input type="email">
+
+        <label>Incheckningsdatum</label>
+        <input type="date">
+
+        <label>Utcheckningsdatum</label>
+        <input type="date">
+
+        <label>Antal gäster</label>
+        <input type="number" min="1" max="10">
+
+        <label>Rumstyp</label>
+        <select>
+            <option>Enkelrum</option>
+            <option>Dubbelrum</option>
+            <option>Lyxsvit</option>
+        </select>
+
+        <label>Önskemål</label>
+        <textarea></textarea>
+
+        <label>Husdjur</label>
+        <select>
+            <option>Ja</option>
+            <option>Nej</option>
+        </select>
+        
+
+        <button class="book-btn">Boka</button>
+    </section>
+
+    <aside class="booking-image">
+        <img src="bilder/hotellrum.webp" alt="Dai-ichi Hotel Tokyo Booking Image">
+        <img src="bilder/hotellrum2.avif" alt="Dai-ichi Hotel Tokyo Booking Image 2">
+        </aside>
+</main>
+
+<footer>
+    Dai-ichi Hotel Tokyo | 105-8621 | 1-2-6 Shimbashi, Minato-ku, Tokyo | TEL +81-3-3501-4411
+</footer>
+
+<script>
+ const navLinks = document.querySelectorAll('nav ul li a');
+ const currentPage = window.location.pathname.split("/").pop();
+
+  navLinks.forEach(link => {
+    const linkPage = link.getAttribute('href');
+    if(linkPage === currentPage){
+      link.classList.add('active'); 
+    } else {
+      link.classList.remove('active');
+    }
+  });
+</script>
+
+    
+</body>
+</html>

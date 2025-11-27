@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakta Dai-ichi Hotel Tokyo för frågor eller bokningshjälp. 
+    Vår reception är tillgänglig alla dagar och vi svarar gärna på e-post eller telefon.">
+    <title>Kontakt | Dai-ichi Hotel Tokyo, Reception och support</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+    <div class="logo-container">
+            <a href="index.html">
+    <div class="logo">
+        <img src="bilder/logo.webp" alt="Dai-ichi Hotel Tokyo Logo">
+    </div>
+    </a>
+
+    <div class="logo-image">
+        <img src="bilder/header.avif" alt="Dai-ichi Hotel Tokyo Header">
+    </div>
+</div>
+        
+    </header>
+
+    <nav>
+    <ul>
+        <li><a href="index.html" class="active">Välkommen</a></li>
+        <li><a href="boka.html">Boka</a></li>
+        <li><a href="hitta.html">Hitta</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+    </ul>
+    </nav>
+   <main class="contact-container">
+    <section class="contact-form">
+        <h2>Kontakta oss</h2>
+        <label>Namn</label>
+        <input type="text">
+        
+        <label>E-mail</label>
+        <input type="email">
+
+        <label>Ämne</label>
+        <input type="text">
+
+        <label>Meddelande</label>
+        <textarea></textarea>
+
+        <button class="submit">Skicka</button>
+    </section>
+
+    <aside class="opening-hours">
+        <h1>Öppettider</h1>
+        <h2>Incheckning</h2>
+        <p>Mån - Sön : 00.00-15.00</p>
+        <h2>Telefon</h2>
+        <p>Mån - Sön : 00.00-24.00</p>
+        <h2>Reception</h2>
+        <p>Mån - Sön : 00.00-24.00</p>
+        <h2>Kontakta oss gärna vid eventuella frågor.</h2>
+    </aside>
+</main>
+
+
+    <footer>
+    Dai-ichi Hotell Tokyo | 105-8621 | 1-2-6 Shimbashi, Minato-ku, Tokyo, Japan | Tel: +81-3-3501-4411
+    </footer>
+    <script>
+ const navLinks = document.querySelectorAll('nav ul li a');
+ const currentPage = window.location.pathname.split("/").pop();
+
+  navLinks.forEach(link => {
+    const linkPage = link.getAttribute('href');
+    if(linkPage === currentPage){
+      link.classList.add('active'); 
+    } else {
+      link.classList.remove('active');
+    }
+  });
+</script>
+</body>
+</html>
